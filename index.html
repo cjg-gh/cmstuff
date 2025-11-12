@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zy</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="burger-menu" id="burgerMenu">☰</div>
+    <div class="logo">🎧 CJ's Shenanigans'</div>
+  </header>
+
+  <!-- Sidebar Menu -->
+  <div class="sidebar" id="sidebar">
+    <div class="menu-item" data-menu="menu1">Menu 1</div>
+    <div class="menu-item" data-menu="menu2">Menu 2</div>
+    <div class="menu-item" data-menu="menu3">Menu 3</div>
+  </div>
+
+  <!-- Menu Content Areas -->
+  <main>
+    <!-- Default Track List (Menu 1 content) -->
+    <div class="menu-content active" id="menu1">
+      <ul class="track-list" id="trackList">
+        <li class="track" data-src="Getting a Blowjob.mp3" data-title="CJ Stuff" data-artist="Artist">Getting a Blowjob</li>
+        <li class="track" data-src="Getting a Blowjob but it's deeper.mp3" data-title="CJ Stuff" data-artist="Artist">Getting a Blowjob but it's deeper</li>
+        <li class="track" data-src="Getting a Blowjob but he came.mp3" data-title="Getting a Blowjob but he came" data-artist="CJ Stuff">Getting a Blowjob and he came</li>
+      </ul>
+    </div>
+
+    <!-- Menu 2 Content -->
+    <div class="menu-content" id="menu2">
+      <ul class="track-list">
+        <li class="track" data-src="Riding me.mp3" data-title="He's being fucked" data-artist="CJ Stuff">He loves to be ridden by her</li>
+        <li class="track" data-src="Bend over.mp3" data-title="He is so cringe" data-artist="CJ Stuff">Doggy Style</li>
+        <li class="track" data-src="He came.mp3" data-title="Nutting inside" data-artist="CJ Stuff">He came inside</li
+        >
+      </ul>
+    </div>
+    
+    <div class="menu-content" id="menu3">
+      <ul class="track-list">
+        <li class="track" data-src="" data-title="" data-artist="CJ Stuff">This page is under CODE-STRUCTION</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer id="nowPlaying">
+    <div class="player-info">
+        <div id="npTitle">Not Playing</div>
+        <div id="npArtist"></div>
+    </div>
+    <div class="controls">
+        <button id="prevBtn">⏮️</button>
+        <button id="playBtn">▶️</button>
+        <button id="pauseBtn">⏸️</button>
+        <button id="nextBtn">⏭️</button>
+    </div>
+    <div class="progress">
+        <i id="progBar"></i>
+    </div>
+</footer>
+  <audio id="audio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

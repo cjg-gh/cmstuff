@@ -1,0 +1,154 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0a1a3a;
+  color: #fff;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: #06275b;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  position: relative;
+}
+
+/* Burger Menu Styles */
+.burger-menu {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5em;
+  cursor: pointer;
+  z-index: 1001;
+  background: none;
+  border: none;
+  color: white;
+}
+
+.burger-menu:hover {
+  color: #00b7ff;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: #06275b;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  padding-top: 60px;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.menu-item {
+  padding: 15px 20px;
+  border-bottom: 1px solid #113366;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background: #123b7a;
+}
+
+/* Main Content Area */
+main {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 120px; /* Space for fixed player */
+}
+
+/* Track List Styles */
+.track-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.track {
+  padding: 15px;
+  border-bottom: 1px solid #113366;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.track:hover {
+  background: #123b7a;
+}
+
+/* Menu Content Styles */
+.menu-content {
+  display: none;
+  height: 100%;
+}
+
+.menu-content.active {
+  display: block;
+}
+
+.message-gallery {
+  padding: 20px;
+}
+
+.message {
+  padding: 15px;
+  border-bottom: 1px solid #113366;
+  margin-bottom: 10px;
+  background: #06275b;
+  border-radius: 5px;
+}
+
+/* Fixed Footer Player */
+footer {
+  background: #061833;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+}
+
+.controls button {
+  background: #1a3e75;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #255cb3;
+}
+
+.progress {
+  width: 90%;
+  margin: 12px auto;
+  height: 8px;
+  background: #222;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress i {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: #00b7ff;
+  transition: width 0.2s linear;
+}
